@@ -1,0 +1,1 @@
+This wiki page is for the initial README. It follows the basic format of announcing the project, and providing links to help other get started. As the project progresses, the README will fill out to be more detailed for future users.
