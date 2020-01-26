@@ -2,7 +2,7 @@ This wiki page is for the initial README. It follows the basic format of announc
 
 Wiki's should describe what issue one sought to solve, how they solved it, references to what resources and tutorial's used, and pictures of the intended outcome. 
 
-
+![](https://user-images.githubusercontent.com/19317411/73132003-a6584300-3fc9-11ea-9388-997f6ca71937.png)
 
 Making a README for a github page is as simple as clicking the "Add README" button, or making a file in the root and naming it README. Github offers a markdown service that accepts some HTML. A quick guide is here -> https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet
 
